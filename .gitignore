@@ -1,0 +1,33 @@
+# Dependencies & build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+bot/.env
+bot/.env.*
+!bot/.env.example
+service_account.json
+bot/service_account.json
+*-credentials.json
+
+# Python
+.venv/
+bot/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Logs & temp
+*.log
+*.tmp
+*.bak
+*.old
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
